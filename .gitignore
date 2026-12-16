@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Secrets and local environment (never commit real values)
+.env
+.env.*
+!.env.example
+
+# Workflow scratch / transient output
+.workflow/logs/
+.workflow/briefs/
+.workflow/proposals/
+.workflow/tasks.json
+.workflow/*-findings.json
+.workflow/discovery.json
+.workflow/answers.json
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

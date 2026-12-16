@@ -1,0 +1,4 @@
+# Keep canonical sources, generated adapter files, and tests LF-only on every platform.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf

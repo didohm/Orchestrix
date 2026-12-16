@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Untitled Project",
+    "createdAt": "2026-12-16T17:19:12.193Z",
+    "updatedAt": "2026-12-16T17:19:12.193Z"
+  },
+  "currentStage": 1,
+  "stageStatus": "in_progress",
+  "stages": [
+    {
+      "number": 1,
+      "id": "discovery",
+      "name": "Interactive Discovery",
+      "status": "in_progress",
+      "startedAt": "2026-12-16T17:19:12.193Z",
+      "passedAt": null,
+      "gate": {
+        "stage": 1,
+        "stageName": "Interactive Discovery",
+        "passed": false,
+        "checkedAt": "2026-12-16T17:19:12.598Z",
+        "checks": [
+          {
+            "id": "s1-fields",
+            "label": "All 10 required discovery areas answered with concrete values",
+            "passed": false,
+            "detail": "Missing/invalid: purpose (is required); brandName (is required); colors (is required); pages (is required); features (is required); designStyle (is required); dashboard (is required); responsiveness (is required); targetAudience (is required); technicalPreferences (is required)"
+          },
+          {
+            "id": "s1-spec",
+            "label": "Discovery & design specification is complete",
+            "passed": false,
+            "detail": "Unresolved template markers on line(s): 9, 13, 17, 21, 25, 29, 33, 37, 41, 45, 49"
+          },
+          {
+            "id": "s1-approval",
+            "label": "Explicit user approval recorded",
+            "passed": false,
+            "detail": "Not approved. Present the spec and record explicit approval with `wf discover approve`."
+          }
+        ]
+      }
+    },
+    {
+      "number": 2,
+      "id": "multi-agent",
+      "name": "Multi-Agent Development",
+      "status": "pending",
+      "startedAt": null,
+      "passedAt": null,
+      "gate": null
+    },
+    {
+      "number": 3,
+      "id": "implementation",
+      "name": "Project Implementation",
+      "status": "pending",
+      "startedAt": null,
+      "passedAt": null,
+      "gate": null
+    },
+    {
+      "number": 4,
+      "id": "debug-audit",
+      "name": "Debugging & Code Audit",
+      "status": "pending",
+      "startedAt": null,
+      "passedAt": null,
+      "gate": null
+    },
+    {
+      "number": 5,
+      "id": "security-audit",
+      "name": "Security Audit",
+      "status": "pending",
+      "startedAt": null,
+      "passedAt": null,
+      "gate": null
+    }
+  ],
+  "discovery": {
+    "answers": {
+      "purpose": "",
+      "brandName": "",
+      "colors": "",
+      "pages": "",
+      "features": "",
+      "designStyle": "",
+      "dashboard": "",
+      "responsiveness": "",
+      "targetAudience": "",
+      "technicalPreferences": ""
+    },
+    "approved": false,
+    "approvedBy": null,
+    "approvedAt": null,
+    "approvalEvidence": null
+  },
+  "tasks": [],
+  "tasksLocked": false,
+  "verifications": [],
+  "findings": [],
+  "security": {
+    "scan": {
+      "id": "scan-mxqfqevx",
+      "stage": 1,
+      "scannedAt": "2026-12-16T17:59:34.364Z",
+      "filesScanned": 218,
+      "hits": [],
+      "counts": {
+        "total": 0,
+        "critical": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 0
+      }
+    },
+    "triaged": {}
+  },
+  "tree": {
+    "generatedAt": null,
+    "files": 0,
+    "directories": 0
+  },
+  "history": [
+    {
+      "at": "2026-12-16T17:19:12.247Z",
+      "stage": 1,
+      "action": "init",
+      "detail": "Initialized workflow for \"Untitled Project\""
+    },
+    {
+      "at": "2026-12-16T17:59:34.366Z",
+      "stage": 1,
+      "action": "security.scan",
+      "detail": "218 files scanned; 0 hit(s)"
+    }
+  ],
+  "updatedAt": "2026-12-16T17:59:34.366Z"
+}

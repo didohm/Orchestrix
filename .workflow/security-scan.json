@@ -1,0 +1,14 @@
+{
+  "id": "scan-mxqfqevx",
+  "stage": 1,
+  "scannedAt": "2026-12-16T17:59:34.364Z",
+  "filesScanned": 218,
+  "hits": [],
+  "counts": {
+    "total": 0,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  }
+}

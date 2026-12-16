@@ -1,0 +1,15 @@
+{
+  "name": "orchestrix",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Orchestrix — a platform-independent, gated five-stage AI development workflow (discovery, multi-agent planning, implementation, debug/audit, security audit) with canonical agents, skills, commands, adapter-generated bindings for OpenCode, Claude Code, Cursor, Gemini CLI, Codex, and generic agent tools, plus a zero-dependency CLI.",
+  "type": "module",
+  "scripts": {
+    "wf": "node tools/workflow/cli.mjs",
+    "workflow:test": "node --test tools/workflow/test/",
+    "workflow:check": "node --test tools/workflow/test/assets.test.mjs tools/workflow/test/canonical.test.mjs tools/workflow/test/adapters.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
