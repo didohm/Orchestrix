@@ -1,4 +1,6 @@
-# Orchestrix
+# 🧩 Orchestrix
+
+[![Stars](https://img.shields.io/github/stars/didohm/Orchestrix?style=flat-square&color=6E40C9)](https://github.com/didohm/Orchestrix/stargazers) [![Last Commit](https://img.shields.io/github/last-commit/didohm/Orchestrix?style=flat-square&color=6E40C9)](https://github.com/didohm/Orchestrix/commits) ![Node](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Zero Dependencies](https://img.shields.io/badge/dependencies-zero-6E40C9?style=flat-square)
 
 **Orchestrix** is a platform-independent, quality-driven **five-stage AI development workflow** with specialist agents, skills, slash commands, gated stage documents, real verification evidence, an independent code audit, a secret/vulnerability audit, and a zero-dependency CLI that makes skipping stages impossible.
 
@@ -130,3 +132,12 @@ Covers: full five-stage happy path (including impossible moves rejected at every
 - Model selection is intentionally left to each platform's configuration (agents inherit the user's default model).
 - `.gitignore` keeps `.env*`, logs, briefs, scratch proposals, dependencies, and build output out of version control while tracking `.workflow/state.json` and `.workflow/adapters.json` so progress and ownership are visible.
 - The project is not a git repository yet; initialize git when you are ready and commit the kit (never `.env` or real credentials).
+
+
+---
+
+## 👤 Author
+
+**Boumedien Himich** — AI Full-Stack Developer · [Portfolio](https://dido.framer.ai) · [GitHub](https://github.com/didohm)
+
+*Focus. Discipline. Execution.*
